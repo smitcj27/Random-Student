@@ -1,0 +1,27 @@
+import random
+
+
+def main():
+      
+    students = ["Isabel","Nikolai","Michael","Charlie","Joseph"]
+    choice = 1
+    
+    while (choice == 1) and len(students) > 0:
+        print('Students:\n', students)
+        choice = int(input("Choose \n1: Remove a Random Name \n2: Exit\n"))
+
+        if choice == 1:
+            picked = rand_student(students)
+            print("Randomly selected:", picked)
+
+    if len(students) == 0:
+        print("\nNo more students.")
+
+def rand_student(students):
+     student = random.choice(students)
+     students.remove(student)
+     return student
+
+if __name__ == "__main__": 
+    main()
+
